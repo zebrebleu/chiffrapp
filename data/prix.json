@@ -1,0 +1,207 @@
+{
+  "metadata": {
+    "dateMAJ": "2026-01-01",
+    "coefInflation": 1.08,
+    "description": "Prix de base en €/unité, hors coefficients régionaux et inflation"
+  },
+  "coefsRegionaux": {
+    "Île-de-France": 1.25,
+    "Provence-Alpes-Côte d'Azur": 1.10,
+    "Corse": 1.15,
+    "Auvergne-Rhône-Alpes": 1.05,
+    "Occitanie": 0.95,
+    "Nouvelle-Aquitaine": 0.95,
+    "Pays de la Loire": 0.92,
+    "Centre-Val de Loire": 0.92,
+    "Grand Est": 0.92,
+    "Bretagne": 0.90,
+    "Normandie": 0.90,
+    "Hauts-de-France": 0.88,
+    "Bourgogne-Franche-Comté": 0.88
+  },
+  "departements": {
+    "75": "Île-de-France",
+    "77": "Île-de-France",
+    "78": "Île-de-France",
+    "91": "Île-de-France",
+    "92": "Île-de-France",
+    "93": "Île-de-France",
+    "94": "Île-de-France",
+    "95": "Île-de-France",
+    "04": "Provence-Alpes-Côte d'Azur",
+    "05": "Provence-Alpes-Côte d'Azur",
+    "06": "Provence-Alpes-Côte d'Azur",
+    "13": "Provence-Alpes-Côte d'Azur",
+    "83": "Provence-Alpes-Côte d'Azur",
+    "84": "Provence-Alpes-Côte d'Azur",
+    "20": "Corse",
+    "2A": "Corse",
+    "2B": "Corse",
+    "01": "Auvergne-Rhône-Alpes",
+    "03": "Auvergne-Rhône-Alpes",
+    "07": "Auvergne-Rhône-Alpes",
+    "15": "Auvergne-Rhône-Alpes",
+    "26": "Auvergne-Rhône-Alpes",
+    "38": "Auvergne-Rhône-Alpes",
+    "42": "Auvergne-Rhône-Alpes",
+    "43": "Auvergne-Rhône-Alpes",
+    "63": "Auvergne-Rhône-Alpes",
+    "69": "Auvergne-Rhône-Alpes",
+    "73": "Auvergne-Rhône-Alpes",
+    "74": "Auvergne-Rhône-Alpes",
+    "09": "Occitanie",
+    "11": "Occitanie",
+    "12": "Occitanie",
+    "30": "Occitanie",
+    "31": "Occitanie",
+    "32": "Occitanie",
+    "34": "Occitanie",
+    "46": "Occitanie",
+    "48": "Occitanie",
+    "65": "Occitanie",
+    "66": "Occitanie",
+    "81": "Occitanie",
+    "82": "Occitanie",
+    "16": "Nouvelle-Aquitaine",
+    "17": "Nouvelle-Aquitaine",
+    "19": "Nouvelle-Aquitaine",
+    "23": "Nouvelle-Aquitaine",
+    "24": "Nouvelle-Aquitaine",
+    "33": "Nouvelle-Aquitaine",
+    "40": "Nouvelle-Aquitaine",
+    "47": "Nouvelle-Aquitaine",
+    "64": "Nouvelle-Aquitaine",
+    "79": "Nouvelle-Aquitaine",
+    "86": "Nouvelle-Aquitaine",
+    "87": "Nouvelle-Aquitaine",
+    "44": "Pays de la Loire",
+    "49": "Pays de la Loire",
+    "53": "Pays de la Loire",
+    "72": "Pays de la Loire",
+    "85": "Pays de la Loire",
+    "18": "Centre-Val de Loire",
+    "28": "Centre-Val de Loire",
+    "36": "Centre-Val de Loire",
+    "37": "Centre-Val de Loire",
+    "41": "Centre-Val de Loire",
+    "45": "Centre-Val de Loire",
+    "08": "Grand Est",
+    "10": "Grand Est",
+    "51": "Grand Est",
+    "52": "Grand Est",
+    "54": "Grand Est",
+    "55": "Grand Est",
+    "57": "Grand Est",
+    "67": "Grand Est",
+    "68": "Grand Est",
+    "88": "Grand Est",
+    "22": "Bretagne",
+    "29": "Bretagne",
+    "35": "Bretagne",
+    "56": "Bretagne",
+    "14": "Normandie",
+    "27": "Normandie",
+    "50": "Normandie",
+    "61": "Normandie",
+    "76": "Normandie",
+    "02": "Hauts-de-France",
+    "59": "Hauts-de-France",
+    "60": "Hauts-de-France",
+    "62": "Hauts-de-France",
+    "80": "Hauts-de-France",
+    "21": "Bourgogne-Franche-Comté",
+    "25": "Bourgogne-Franche-Comté",
+    "39": "Bourgogne-Franche-Comté",
+    "58": "Bourgogne-Franche-Comté",
+    "70": "Bourgogne-Franche-Comté",
+    "71": "Bourgogne-Franche-Comté",
+    "89": "Bourgogne-Franche-Comté",
+    "90": "Bourgogne-Franche-Comté"
+  },
+  "metiers": {
+    "peinture": {
+      "nom": "Peinture intérieure",
+      "unite": "m²",
+      "description": "Peinture murs et plafonds, inclut préparation des surfaces",
+      "gammes": {
+        "eco": {
+          "label": "Éco",
+          "description": "Peinture standard, 1 couche de préparation + 1 couche finition",
+          "min": 15,
+          "moyen": 20,
+          "max": 28
+        },
+        "standard": {
+          "label": "Standard",
+          "description": "Peinture qualité courante, 2 couches, rebouchage inclus",
+          "min": 25,
+          "moyen": 35,
+          "max": 45
+        },
+        "premium": {
+          "label": "Premium",
+          "description": "Peinture haut de gamme, 3 couches, enduit de lissage inclus",
+          "min": 45,
+          "moyen": 60,
+          "max": 80
+        }
+      }
+    },
+    "plomberie": {
+      "nom": "Plomberie sanitaire",
+      "unite": "point",
+      "description": "Par point sanitaire (lavabo, évier, WC, douche, baignoire = 1 point chacun)",
+      "gammes": {
+        "eco": {
+          "label": "Éco",
+          "description": "Équipements entrée de gamme, robinetterie basique",
+          "min": 200,
+          "moyen": 320,
+          "max": 450
+        },
+        "standard": {
+          "label": "Standard",
+          "description": "Équipements milieu de gamme, robinetterie qualité courante",
+          "min": 380,
+          "moyen": 550,
+          "max": 750
+        },
+        "premium": {
+          "label": "Premium",
+          "description": "Équipements haut de gamme, robinetterie design, installation soignée",
+          "min": 680,
+          "moyen": 950,
+          "max": 1350
+        }
+      }
+    },
+    "electricite": {
+      "nom": "Électricité",
+      "unite": "point",
+      "description": "Par point électrique (prise, interrupteur, luminaire, disjoncteur = 1 point chacun)",
+      "gammes": {
+        "eco": {
+          "label": "Éco",
+          "description": "Appareillage basique, câblage apparent possible",
+          "min": 80,
+          "moyen": 115,
+          "max": 155
+        },
+        "standard": {
+          "label": "Standard",
+          "description": "Appareillage standard, câblage encastré, mise aux normes NF C 15-100",
+          "min": 120,
+          "moyen": 170,
+          "max": 230
+        },
+        "premium": {
+          "label": "Premium",
+          "description": "Appareillage design, domotique compatible, finitions soignées",
+          "min": 190,
+          "moyen": 270,
+          "max": 370
+        }
+      }
+    }
+  }
+}
