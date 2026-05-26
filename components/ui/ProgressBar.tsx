@@ -10,7 +10,7 @@ export function ProgressBar({ currentStep, totalSteps, labels }: ProgressBarProp
   return (
     <div className="mb-8">
       <div className="flex justify-between mb-2">
-        {labels.map((label, i) => (
+        {labels.slice(0, totalSteps).map((label, i) => (
           <span
             key={i}
             className={`text-xs font-medium ${
